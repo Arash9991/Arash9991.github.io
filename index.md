@@ -1,8 +1,8 @@
 ---
-title: YOUR NAME
+title: Arash9991
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Arash9991 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
@@ -18,7 +18,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
 | 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
@@ -52,4 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+I like all the labs.
